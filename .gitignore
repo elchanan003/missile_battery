@@ -1,3 +1,5 @@
+course/
+CLAUDE.md
 __pycache__/
 .venv/
 .pytest_cache/

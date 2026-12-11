@@ -1,6 +1,6 @@
-from missile import Missile
-from missile_types import MISSILE_TYPES
-from exceptions import UnknownMissileTypeError, InvalidIndexError, NotEnoughMissilesError
+from missile_app.missile import Missile
+from missile_app.missile_types import MISSILE_TYPES
+from missile_app.exceptions import UnknownMissileTypeError, InvalidIndexError, NotEnoughMissilesError
 
 
 class Battery:

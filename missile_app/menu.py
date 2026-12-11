@@ -1,6 +1,6 @@
-from battery import Battery
-from missile_types import MISSILE_TYPES
-from exceptions import BatteryError
+from missile_app.battery import Battery
+from missile_app.missile_types import MISSILE_TYPES
+from missile_app.exceptions import BatteryError
 
 
 class Menu:

@@ -1,4 +1,4 @@
-from menu import Menu
+from missile_app.menu import Menu
 
 
 def main():
